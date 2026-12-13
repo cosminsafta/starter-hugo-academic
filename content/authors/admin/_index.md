@@ -14,13 +14,15 @@ organizations:
   url: https://www.sandia.gov/
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include uncertainty quantification, machine learning, and statistics.
+bio: My research interests include uncertainty quantification, scientific machine learning, agentic AI, and statistics.
 
 # Interests to show in About widget
 interests:
 - Uncertainty Quantification
-- Machine Learning 
-- Bayesian Inference
+- Scientific Machine Learning and Agentic AI
+- Bayesian Inference and Model Calibration
+- Surrogate Models for Computational Science
+- Performance-Portable Scientific Software
 
 # Education to show in About widget
 education:
@@ -63,6 +65,10 @@ email: ""
 highlight_name: true
 ---
 
-I am a Distinguished Member of Technical Staff at Sandia National Laboratories. My research focuses on computational science with 20+ years of experience in developing algorithms for a large set of applications. I am involved in and leading research projects pertaining to uncertainty quantification and machine learning in combustion, climate modeling, biosurveillance, power grids, material science, stochastic network models, and re-entry vehicle trajectories, as well as statistical modeling related to adversarial aspects in machine learning.
+I am a Distinguished Member of Technical Staff at Sandia National Laboratories. My research focuses on computational science, with 25+ years of experience in developing algorithms for a wide range of applications. I lead and contribute to research projects on uncertainty quantification and scientific machine learning for large-scale computational models, with applications in materials science, combustion and chemical kinetics, earth system modeling, biosurveillance, and power grids.
 
-{{< icon name="download" pack="fas" >}} Download my {{< staticref "uploads/safta_cv_2022.pdf" "newtab" >}}resumé{{< /staticref >}}.
+My recent work centers on surrogate models that make expensive simulations affordable for design and uncertainty studies, uncertainty quantification for neural network models, Bayesian inference and calibration for stochastic and data-sparse models, and performance-portable scientific software, including UQTk, TChem, CSPlib, TChem-atm, and PRIME.
+
+I am currently interested in agentic AI for scientific machine learning: workflows in which AI agents plan and carry out modeling tasks, such as constructing and validating surrogate models, setting up uncertainty quantification and calibration studies, and developing scientific software, with the scientist in the loop and with uncertainty quantification as a check on the reliability of the results.
+
+{{< icon name="download" pack="fas" >}} Download my {{< staticref "uploads/safta_cv_2026.pdf" "newtab" >}}resumé{{< /staticref >}}.

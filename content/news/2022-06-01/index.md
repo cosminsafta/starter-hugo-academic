@@ -29,7 +29,7 @@ tags:
 - Academic
 
 categories:
-- minisimposium
+- minisymposium
 
 ---
 
