@@ -67,7 +67,7 @@ highlight_name: true
 
 I am a Distinguished Member of Technical Staff at Sandia National Laboratories. My research focuses on computational science, with 25+ years of experience in developing algorithms for a wide range of applications. I lead and contribute to research projects on uncertainty quantification and scientific machine learning for large-scale computational models, with applications in materials science, combustion and chemical kinetics, earth system modeling, biosurveillance, and power grids.
 
-My recent work centers on surrogate models that make expensive simulations affordable for design and uncertainty studies, uncertainty quantification for neural network models, Bayesian inference and calibration for stochastic and data-sparse models, and performance-portable scientific software, including UQTk, TChem, CSPlib, TChem-atm, and PRIME.
+My recent work centers on surrogate models that make expensive simulations affordable for design and uncertainty studies, uncertainty quantification for neural network models, Bayesian inference and calibration for stochastic and data-sparse models, and performance-portable scientific software, including UQTk, pypolymix, TChem, CSPlib, TChem-atm, and PRIME.
 
 I am currently interested in agentic AI for scientific machine learning: workflows in which AI agents plan and carry out modeling tasks, such as constructing and validating surrogate models, setting up uncertainty quantification and calibration studies, and developing scientific software, with the scientist in the loop and with uncertainty quantification as a check on the reliability of the results.
 
