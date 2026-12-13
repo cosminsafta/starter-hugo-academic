@@ -35,6 +35,7 @@ experience:
       - Develop statistical methods for outbreak detection and for the calibration of agent-based epidemiological models
       - Co-develop performance-portable software for the analysis of complex kinetic models (TChem, CSPlib, TChem-atm)
       - Lead and participate in research proposals and scientific projects, and mentor postdoctoral appointees and summer students
+      - Founding member and first Secretary (2023-2024) of the SIAM Northern and Central California Section; co-organized the section's first conference (Merced, CA, October 2024)
 
   - title: Principal Member of Technical Staff
     company: Sandia National Laboratories
